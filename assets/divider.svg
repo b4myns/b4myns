@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="28" viewBox="0 0 880 28" role="presentation">
+  <defs>
+    <linearGradient id="lineLeft" gradientUnits="userSpaceOnUse" x1="24" y1="14" x2="382" y2="14">
+      <stop offset="0%" stop-color="#CDB89B" stop-opacity="0" />
+      <stop offset="100%" stop-color="#C0633F" stop-opacity="0.85" />
+    </linearGradient>
+    <linearGradient id="lineRight" gradientUnits="userSpaceOnUse" x1="498" y1="14" x2="856" y2="14">
+      <stop offset="0%" stop-color="#C0633F" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#CDB89B" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <line x1="24" y1="14" x2="382" y2="14" stroke="url(#lineLeft)" stroke-width="1.2" />
+  <line x1="498" y1="14" x2="856" y2="14" stroke="url(#lineRight)" stroke-width="1.2" />
+
+  <circle cx="396" cy="14" r="2.2" fill="#5E785A" />
+  <polygon points="414,9.5 418.5,14 414,18.5 409.5,14" fill="#3B6E75" />
+  <polygon points="440,5.5 448.5,14 440,22.5 431.5,14" fill="#F6EFE4" stroke="#C0633F" stroke-width="1.5" />
+  <circle cx="440" cy="14" r="2.5" fill="#C99238" />
+  <polygon points="466,9.5 470.5,14 466,18.5 461.5,14" fill="#3B6E75" />
+  <circle cx="484" cy="14" r="2.2" fill="#5E785A" />
+</svg>
