@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1730" viewBox="0 0 880 1730" role="img" aria-label="Younes Delhoum (b4m) — Full-Stack, Cloud, AI &amp; UI/UX">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1844" viewBox="0 0 880 1844" role="img" aria-label="Younes Delhoum (b4m) — Full-Stack, Cloud, AI &amp; UI/UX">
   <defs>
-    
     <linearGradient id="sheetBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#F6EFE4" />
       <stop offset="32%" stop-color="#FAF4EC" />
@@ -46,12 +45,33 @@
       <stop offset="100%" stop-color="#CDB89B" stop-opacity="0" />
     </linearGradient>
 
-    <linearGradient id="plumIndigo" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#EFE5EC" />
-      <stop offset="100%" stop-color="#E7ECF4" />
+    <linearGradient id="charterFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDF8EF" />
+      <stop offset="60%" stop-color="#F8EFE0" />
+      <stop offset="100%" stop-color="#F2E5CF" />
     </linearGradient>
 
-    
+    <linearGradient id="plate1Sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E7C29E" />
+      <stop offset="58%" stop-color="#F4DEC4" />
+      <stop offset="100%" stop-color="#DFB285" />
+    </linearGradient>
+    <linearGradient id="plate2Sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7D3E39" />
+      <stop offset="60%" stop-color="#B06558" />
+      <stop offset="100%" stop-color="#D7A192" />
+    </linearGradient>
+    <linearGradient id="plate3Sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2F3B27" />
+      <stop offset="55%" stop-color="#4F5E38" />
+      <stop offset="100%" stop-color="#7A8659" />
+    </linearGradient>
+    <linearGradient id="plate4Sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#352B3E" />
+      <stop offset="55%" stop-color="#61425B" />
+      <stop offset="100%" stop-color="#9A7185" />
+    </linearGradient>
+
     <radialGradient id="glowTerracotta" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#C0633F" stop-opacity="0.16" />
       <stop offset="100%" stop-color="#C0633F" stop-opacity="0" />
@@ -83,7 +103,6 @@
       <stop offset="100%" stop-color="#F6EFE4" stop-opacity="0" />
     </radialGradient>
 
-    
     <pattern id="draftGrid" width="72" height="72" patternUnits="userSpaceOnUse">
       <path d="M 24 0 V 72 M 48 0 V 72 M 0 24 H 72 M 0 48 H 72" fill="none" stroke="#C5B095" stroke-width="0.6" opacity="0.2" />
       <path d="M 72 0 L 0 0 0 72" fill="none" stroke="#B79E7F" stroke-width="0.9" opacity="0.22" />
@@ -96,48 +115,46 @@
     <pattern id="dotGrid" width="18" height="18" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="0.95" fill="#BFA788" opacity="0.34" />
     </pattern>
-    <pattern id="awningStripes" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
-      <line x1="0" y1="0" x2="0" y2="14" stroke="#C87E43" stroke-width="5" opacity="0.065" />
-    </pattern>
     <pattern id="hexCluster" width="40" height="34.6" patternUnits="userSpaceOnUse">
       <polygon points="10,0 30,0 40,17.3 30,34.6 10,34.6 0,17.3" fill="none" stroke="#4E5E7E" stroke-width="0.7" opacity="0.13" />
     </pattern>
+    <pattern id="hatchOchre" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#8C5324" stroke-width="1" opacity="0.14" />
+    </pattern>
 
-    
     <clipPath id="outerClip">
-      <rect x="0.5" y="0.5" width="879" height="1729" rx="14" />
+      <rect x="0.5" y="0.5" width="879" height="1843" rx="14" />
     </clipPath>
-    <clipPath id="card1Clip"><rect x="36" y="1194" width="396" height="178" rx="10" /></clipPath>
-    <clipPath id="card2Clip"><rect x="448" y="1194" width="396" height="178" rx="10" /></clipPath>
-    <clipPath id="card3Clip"><rect x="36" y="1388" width="396" height="178" rx="10" /></clipPath>
-    <clipPath id="card4Clip"><rect x="448" y="1388" width="396" height="178" rx="10" /></clipPath>
+    <clipPath id="artClip1"><rect x="44" y="1234" width="172" height="168" rx="1" /></clipPath>
+    <clipPath id="artClip2"><rect x="250" y="1264" width="172" height="168" rx="1" /></clipPath>
+    <clipPath id="artClip3"><rect x="456" y="1234" width="172" height="168" rx="1" /></clipPath>
+    <clipPath id="artClip4"><rect x="662" y="1264" width="172" height="168" rx="1" /></clipPath>
   </defs>
 
   <style>
-    .eyebrow { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 11.5px; letter-spacing: 1.6px; fill: #C0633F; font-weight: 600; }
-    .pill-text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 10px; letter-spacing: 1.1px; fill: #455D41; font-weight: 600; }
-    .title { font-family: Georgia, "Times New Roman", serif; font-size: 36px; font-weight: 700; letter-spacing: -0.4px; fill: #2B2118; }
-    .subtitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 400; fill: #5F4D3D; }
-    .meta { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 12.5px; fill: #6B5847; }
-    .spec-tag { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 9px; letter-spacing: 1.1px; fill: #8E765A; opacity: 0.72; }
-    .mono-mark { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 11.5px; letter-spacing: 1.6px; font-weight: 700; fill: #F6EFE4; }
-    .sec-pill { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 10.5px; letter-spacing: 1.4px; font-weight: 700; fill: #FAF5ED; }
-    .sec-meta { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 9.5px; letter-spacing: 1.3px; fill: #7C6A5C; }
-    .ov-body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; fill: #3F3129; }
-    .ov-focus-head { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 10.5px; letter-spacing: 1.6px; font-weight: 700; fill: #7D5468; }
-    .ov-bullet { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; fill: #4A3A31; }
-    .mc-label { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 9.5px; letter-spacing: 1.5px; font-weight: 700; }
-    .mc-val { font-family: Georgia, "Times New Roman", serif; font-size: 13.5px; font-weight: 700; fill: #2B2118; }
-    .mc-sub { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 10.5px; fill: #645348; }
-    .lane-title { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 10.5px; letter-spacing: 1.2px; font-weight: 700; }
-    .lane-sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; fill: #695A4F; }
-    .chip-text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 10.5px; fill: #342821; }
-    .c-badge { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 9.5px; letter-spacing: 1.2px; font-weight: 700; fill: #FAF5ED; }
-    .c-title { font-family: Georgia, "Times New Roman", serif; font-size: 16.2px; font-weight: 700; fill: #2B2118; }
-    .c-tags { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 10px; letter-spacing: 0.4px; }
-    .c-body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12.4px; fill: #46372E; }
-    .ghost-num { font-family: Georgia, "Times New Roman", serif; font-size: 84px; font-weight: 700; }
-    .watermark { font-family: Georgia, "Times New Roman", serif; font-size: 128px; font-style: italic; fill: #C0633F; opacity: 0.06; }
+    .eyebrow { font-family: "IM Fell English", "EB Garamond", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif; font-size: 14px; letter-spacing: 2px; fill: #C0633F; font-style: italic; font-weight: 600; }
+    .pill-text { font-family: "Cinzel", "Palatino Linotype", "Book Antiqua", Georgia, serif; font-size: 9.5px; letter-spacing: 1.3px; fill: #455D41; font-weight: 600; }
+    .title { font-family: "IM Fell English", "Cormorant Garamond", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif; font-size: 46px; font-style: italic; font-weight: 700; letter-spacing: -0.3px; fill: #2B2118; }
+    .subtitle { font-family: "EB Garamond", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif; font-size: 28px; font-style: italic; font-weight: 500; fill: #5F4D3D; }
+    .mono-mark { font-family: "IM Fell English", "Palatino Linotype", Georgia, serif; font-size: 12.5px; font-style: italic; letter-spacing: 1.4px; font-weight: 700; fill: #F6EFE4; }
+    .sec-pill { font-family: "Cinzel", "Palatino Linotype", "Book Antiqua", Georgia, serif; font-size: 10px; letter-spacing: 1.8px; font-weight: 700; fill: #FAF5ED; }
+    .ov-body { font-family: "EB Garamond", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif; font-size: 16px; fill: #3F3129; }
+    .ov-focus-head { font-family: "Cinzel", "Palatino Linotype", Georgia, serif; font-size: 10px; letter-spacing: 1.8px; font-weight: 700; fill: #7D5468; }
+    .ov-bullet { font-family: "EB Garamond", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif; font-size: 15px; fill: #4A3A31; }
+    .mc-label { font-family: "Cinzel", "Palatino Linotype", Georgia, serif; font-size: 8.5px; letter-spacing: 2px; font-weight: 700; }
+    .mc-val { font-family: "IM Fell English", "EB Garamond", "Palatino Linotype", "Book Antiqua", Georgia, serif; font-size: 13.5px; font-style: italic; font-weight: 700; fill: #261B14; }
+    .mc-sub { font-family: "EB Garamond", "Palatino Linotype", "Book Antiqua", Georgia, serif; font-size: 12px; font-style: italic; fill: #645348; }
+    .mc-init { font-family: "Cinzel", "Palatino Linotype", Georgia, serif; font-size: 10px; font-weight: 700; fill: #FAF4EA; }
+    .lane-title { font-family: "Cinzel", "Palatino Linotype", Georgia, serif; font-size: 10px; letter-spacing: 1.4px; font-weight: 700; }
+    .lane-sub { font-family: "EB Garamond", "Palatino Linotype", Georgia, serif; font-size: 12px; font-style: italic; fill: #695A4F; }
+
+    .p-num { font-family: "Cinzel", "Palatino Linotype", Georgia, serif; font-size: 10.5px; letter-spacing: 1.8px; font-weight: 700; }
+    .p-tab { font-family: "IM Fell English", "EB Garamond", "Palatino Linotype", Georgia, serif; font-size: 11px; font-style: italic; font-weight: 700; letter-spacing: 0.4px; fill: #FAF5ED; }
+    .p-title { font-family: "IM Fell English", "Cormorant Garamond", "Palatino Linotype", "Book Antiqua", Georgia, serif; font-size: 16.5px; font-style: italic; font-weight: 700; fill: #2B2118; }
+    .p-body { font-family: "EB Garamond", "Palatino Linotype", "Book Antiqua", Georgia, serif; font-size: 12.5px; fill: #3F3026; }
+    .p-tags { font-family: "Cinzel", "Palatino Linotype", Georgia, serif; font-size: 7.5px; letter-spacing: 1px; font-weight: 600; }
+    .contact-text { font-family: "EB Garamond", "Palatino Linotype", "Book Antiqua", Georgia, serif; font-size: 12.5px; font-style: italic; letter-spacing: 0.4px; fill: #4F3E31; }
+    .watermark { font-family: "IM Fell English", "Palatino Linotype", Georgia, serif; font-size: 128px; font-style: italic; fill: #C0633F; opacity: 0.055; }
 
     .drift { animation: dashDrift 28s linear infinite; }
     .pulse { animation: softPulse 4s ease-in-out infinite; }
@@ -150,38 +167,31 @@
     }
   </style>
 
-  
   <g clip-path="url(#outerClip)">
-    
-    <rect x="0" y="0" width="880" height="1730" fill="url(#sheetBg)" />
+    <rect x="0" y="0" width="880" height="1844" fill="url(#sheetBg)" />
 
-    
     <circle cx="760" cy="60" r="240" fill="url(#glowTerracotta)" />
     <circle cx="628" cy="240" r="190" fill="url(#glowOchre)" />
     <circle cx="90" cy="390" r="210" fill="url(#glowPlum)" />
     <circle cx="800" cy="620" r="220" fill="url(#glowTeal)" />
     <circle cx="120" cy="940" r="230" fill="url(#glowOlive)" />
-    <circle cx="760" cy="1290" r="250" fill="url(#glowPlum)" />
-    <circle cx="440" cy="1660" r="260" fill="url(#glowOchre)" />
+    <circle cx="760" cy="1340" r="250" fill="url(#glowPlum)" />
+    <circle cx="440" cy="1720" r="260" fill="url(#glowOchre)" />
 
-    
-    <rect x="0" y="6" width="544" height="1600" fill="url(#draftGrid)" opacity="0.62" />
+    <rect x="0" y="6" width="544" height="1714" fill="url(#draftGrid)" opacity="0.62" />
     <rect x="544" y="6" width="336" height="240" fill="url(#maghrebLattice)" />
-    <rect x="544" y="6" width="336" height="1600" fill="url(#dotGrid)" opacity="0.58" />
+    <rect x="544" y="6" width="336" height="1714" fill="url(#dotGrid)" opacity="0.58" />
     <rect x="640" y="720" width="240" height="180" fill="url(#hexCluster)" />
 
-    
     <rect x="544" y="346" width="336" height="314" fill="url(#rightTint)" />
 
-    
     <rect x="0" y="0" width="880" height="6" fill="url(#earthBar)" />
-    <rect x="874" y="6" width="6" height="1724" fill="url(#spineGrad)" opacity="0.88" />
+    <rect x="874" y="6" width="6" height="1838" fill="url(#spineGrad)" opacity="0.88" />
 
     
     <g>
       <text class="watermark" x="454" y="156" text-anchor="middle">φ</text>
 
-      
       <g opacity="0.46">
         <rect x="412" y="42" width="102" height="58" rx="6" fill="#F6EFE4" fill-opacity="0.65" stroke="#C4AF92" stroke-width="0.9" />
         <circle cx="422" cy="51" r="2" fill="#C0633F" opacity="0.7" />
@@ -193,16 +203,11 @@
         <rect x="420" y="86" width="32" height="7" rx="3.5" fill="#3B6E75" fill-opacity="0.22" />
       </g>
 
-      
-      <rect x="28" y="28" width="380" height="188" fill="url(#textVeil)" />
+      <rect x="28" y="28" width="400" height="188" fill="url(#textVeil)" />
 
-      
       <line x1="544" y1="30" x2="544" y2="236" stroke="#C5AE90" stroke-width="1" stroke-dasharray="3 4" />
       <polygon points="544,22 548,26 544,30 540,26" fill="#C0633F" />
-      <text class="spec-tag" x="534" y="220" text-anchor="end">61.8%</text>
-      <text class="spec-tag" x="554" y="220" text-anchor="start">38.2%</text>
 
-      
       <g transform="translate(566, 36) scale(1.2)" fill="none">
         <g stroke="#B49876" stroke-width="0.65" opacity="0.24">
           <rect x="0" y="0" width="233" height="144" />
@@ -215,7 +220,6 @@
         <path d="M 0 144 A 144 144 0 0 1 144 0 A 89 89 0 0 1 233 89 A 55 55 0 0 1 178 144 A 34 34 0 0 1 144 110 A 21 21 0 0 1 165 89 A 13 13 0 0 1 178 102" stroke="#C0633F" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.32" />
       </g>
 
-      
       <g transform="translate(712, 120)">
         <line x1="-108" y1="0" x2="108" y2="0" stroke="#CBB69A" stroke-width="0.9" opacity="0.55" />
         <line x1="0" y1="-88" x2="0" y2="88" stroke="#CBB69A" stroke-width="0.9" opacity="0.55" />
@@ -234,31 +238,28 @@
         <circle cx="-38.9" cy="38.9" r="3.6" fill="#5E785A" stroke="#F6EFE4" stroke-width="1.4" />
         <circle cx="-24" cy="-24" r="3" fill="#C99238" stroke="#F6EFE4" stroke-width="1.2" />
         <rect x="-25" y="-12" width="50" height="24" rx="12" fill="#2B2118" />
-        <text class="mono-mark" x="0" y="4" text-anchor="middle">b4m</text>
+        <text class="mono-mark" x="0" y="4.5" text-anchor="middle">b4m</text>
       </g>
 
-      
       <g transform="translate(606, 56) scale(1.05)" class="twinkle">
         <path d="M 0 -7 L 1.7 -1.7 L 7 0 L 1.7 1.7 L 0 7 L -1.7 1.7 L -7 0 L -1.7 -1.7 Z" fill="#C99238" />
       </g>
       <g transform="translate(822, 176) scale(0.95)" class="twinkle">
         <path d="M 0 -7 L 1.7 -1.7 L 7 0 L 1.7 1.7 L 0 7 L -1.7 1.7 L -7 0 L -1.7 -1.7 Z" fill="#C0633F" />
       </g>
-      <text class="spec-tag" x="836" y="34" text-anchor="end">21 · 34 · 55</text>
-      <text class="spec-tag" x="836" y="218" text-anchor="end">φ = 1.618</text>
 
-      
-      <circle class="pulse" cx="59" cy="54" r="3.5" fill="#5E785A" />
-      <text class="eyebrow" x="72" y="58">ALGIERS, ALGERIA</text>
-      <rect x="234" y="44" width="128" height="20" rx="10" fill="#E3ECE1" stroke="#5E785A" stroke-width="0.9" stroke-opacity="0.65" />
-      <text class="pill-text" x="298" y="57.5" text-anchor="middle">OPEN TO COLLAB</text>
+      <circle class="pulse" cx="59" cy="61.5" r="3.8" fill="#5E785A" />
+      <text class="eyebrow" x="72" y="66">Algiers, Algeria</text>
+      <rect x="236" y="51" width="138" height="21" rx="10.5" fill="#E3ECE1" stroke="#5E785A" stroke-width="0.9" stroke-opacity="0.65" />
+      <text class="pill-text" x="305" y="64.8" text-anchor="middle">OPEN TO COLLAB</text>
 
-      <text class="title" x="55" y="114">Younes Delhoum<tspan fill="#C0633F">.</tspan></text>
-      <text class="subtitle" x="55" y="150">
+      <text class="title" x="55" y="128">Younes Delhoum<tspan fill="#C0633F">.</tspan></text>
+
+      <text class="subtitle" x="55" y="166">
         <tspan fill="#C0633F" font-weight="600">Full-Stack</tspan><tspan fill="#B89F7F"> · </tspan><tspan fill="#3B6E75" font-weight="600">Cloud</tspan><tspan fill="#B89F7F"> · </tspan><tspan fill="#5E785A" font-weight="600">UI/UX</tspan>
       </text>
-      <line x1="55" y1="172" x2="220" y2="172" stroke="url(#earthBar)" stroke-width="2.5" stroke-linecap="round" />
-      <text class="meta" x="55" y="200">B.Sc. Computer Science (ISIL) · USTHB</text>
+
+      <line x1="55" y1="189" x2="292" y2="189" stroke="url(#earthBar)" stroke-width="2.6" stroke-linecap="round" />
     </g>
 
     
@@ -282,20 +283,18 @@
       <text x="730" y="96" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="82" fill="#7D5468" opacity="0.22">”</text>
 
       <line x1="336" y1="28" x2="376" y2="28" stroke="#7D5468" stroke-width="0.9" opacity="0.5" />
-      <text x="440" y="31.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="2" font-weight="600" fill="#7D5468">PHILOSOPHY</text>
+      <text x="440" y="31.5" text-anchor="middle" font-family="Cinzel, &#39;Palatino Linotype&#39;, Georgia, serif" font-size="9.5" letter-spacing="2.2" font-weight="600" fill="#7D5468">PHILOSOPHY</text>
       <line x1="504" y1="28" x2="544" y2="28" stroke="#7D5468" stroke-width="0.9" opacity="0.5" />
 
-      <text x="440" y="64" text-anchor="middle" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="18.5" font-style="italic" fill="#32232A">
-        Engineering resilient architecture beneath calm, readable interfaces.
+      <text x="440" y="65" text-anchor="middle" font-family="&#39;IM Fell English&#39;, &#39;EB Garamond&#39;, &#39;Palatino Linotype&#39;, &#39;Book Antiqua&#39;, Palatino, Georgia, serif" font-size="22" font-style="italic" fill="#32232A">
+        Beyond Code &amp; Design.
       </text>
     </g>
 
     
     <g transform="translate(0, 346)">
-      
-      <text x="488" y="162" text-anchor="middle" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="110" fill="#C47B6E" opacity="0.075">{ }</text>
+      <text x="488" y="162" text-anchor="middle" font-family="&#39;IM Fell English&#39;, Georgia, serif" font-size="110" font-style="italic" fill="#C47B6E" opacity="0.075">{ }</text>
 
-      
       <g stroke="#6E733B" stroke-width="1.2" fill="#6E733B" fill-opacity="0.16" opacity="0.52">
         <path d="M 468 298 Q 492 256 526 226" fill="none" />
         <ellipse cx="484" cy="270" rx="9" ry="3.8" transform="rotate(-55 484 270)" />
@@ -304,26 +303,22 @@
         <circle cx="496" cy="263" r="2.2" fill="#7D5468" stroke="none" opacity="0.7" />
       </g>
 
-      
       <line x1="544" y1="0" x2="544" y2="314" stroke="#C8AFA2" stroke-width="1" stroke-dasharray="3 4" />
       <polygon points="544,18 548,22 544,26 540,22" fill="#7D5468" />
       <polygon points="544,288 548,292 544,296 540,292" fill="#4E5E7E" />
 
-      
-      <rect x="38" y="28" width="124" height="24" rx="12" fill="#7D5468" />
-      <text class="sec-pill" x="100" y="44" text-anchor="middle">✦ OVERVIEW</text>
+      <rect x="38" y="28" width="124" height="24" rx="2" fill="#7D5468" stroke="#533343" stroke-width="0.8" />
+      <text class="sec-pill" x="100" y="43.5" text-anchor="middle">✦ OVERVIEW</text>
       <line x1="176" y1="40" x2="516" y2="40" stroke="#D1B7B1" stroke-width="1" />
       <circle cx="516" cy="40" r="2.5" fill="#C47B6E" />
 
-      
-      <text class="ov-body" x="40" y="92">I’m a Computer Science student specializing in <tspan font-weight="700" fill="#2B2118">full-stack</tspan></text>
-      <text class="ov-body" x="40" y="114"><tspan font-weight="700" fill="#2B2118">engineering</tspan>, <tspan font-weight="700" fill="#2B2118">cloud infrastructure</tspan>, and <tspan font-weight="700" fill="#2B2118">interface design</tspan>.</text>
+      <text class="ov-body" x="40" y="92">I’m a Computer Science student specializing in <tspan font-style="italic" font-weight="700" fill="#2B2118">full-stack</tspan></text>
+      <text class="ov-body" x="40" y="114"><tspan font-style="italic" font-weight="700" fill="#2B2118">engineering</tspan>, <tspan font-style="italic" font-weight="700" fill="#2B2118">cloud infrastructure</tspan>, and <tspan font-style="italic" font-weight="700" fill="#2B2118">interface design</tspan>.</text>
       <text class="ov-body" x="40" y="136">I build maintainable web platforms, automated community</text>
       <text class="ov-body" x="40" y="158">tools, and AI &amp; ML workflows.</text>
 
       <line x1="40" y1="178" x2="432" y2="178" stroke="#D5C1B5" stroke-width="0.9" stroke-dasharray="2 3" />
 
-      
       <text class="ov-focus-head" x="40" y="202">◆ CORE FOCUS</text>
       <polygon points="45,217 48.5,220.5 45,224 41.5,220.5" fill="#C47B6E" />
       <text class="ov-bullet" x="58" y="225">Full-stack web — <tspan font-style="italic" fill="#6B5148">Next.js, React, NestJS, FastAPI, Django</tspan></text>
@@ -332,24 +327,72 @@
       <polygon points="45,265 48.5,268.5 45,272 41.5,268.5" fill="#6E733B" />
       <text class="ov-bullet" x="58" y="273">UI/UX design systems &amp; brand visual identity</text>
 
-      
-      <rect x="572" y="40" width="272" height="68" rx="8" fill="#FBF7F0" fill-opacity="0.86" stroke="#D8C2C0" stroke-width="1" />
-      <rect x="572" y="40" width="5" height="68" rx="2.5" fill="#7D5468" />
-      <text class="mc-label" x="592" y="61" fill="#7D5468">◈ EDUCATION</text>
-      <text class="mc-val" x="592" y="81">B.Sc. Computer Science (ISIL)</text>
-      <text class="mc-sub" x="592" y="98">USTHB</text>
+      <g transform="translate(566, 20)">
+        <path d="M 140 2 Q 208 26 276 26 L 276 268 L 4 268 L 4 26 Q 72 26 140 2 Z" fill="url(#charterFill)" stroke="#7D5E3C" stroke-width="1.35" stroke-linejoin="miter" />
+        <path d="M 140 9 Q 204 31 270 31 L 270 262 L 10 262 L 10 31 Q 76 31 140 9 Z" fill="none" stroke="#C99238" stroke-width="0.85" stroke-opacity="0.7" />
 
-      <rect x="572" y="122" width="272" height="68" rx="8" fill="#FBF7F0" fill-opacity="0.86" stroke="#DEC5BA" stroke-width="1" />
-      <rect x="572" y="122" width="5" height="68" rx="2.5" fill="#C47B6E" />
-      <text class="mc-label" x="592" y="143" fill="#B56558">◈ LEADERSHIP</text>
-      <text class="mc-val" x="592" y="163">Core Team &amp; Social Media Lead</text>
-      <text class="mc-sub" x="592" y="180">AWS SBG USTHB</text>
+        <circle cx="140" cy="21" r="7.5" fill="#8A4842" stroke="#F8EFE0" stroke-width="1.2" />
+        <polygon points="140,16.5 144.5,21 140,25.5 135.5,21" fill="#F8EFE0" opacity="0.9" />
 
-      <rect x="572" y="204" width="272" height="68" rx="8" fill="#FBF7F0" fill-opacity="0.86" stroke="#C6CDD9" stroke-width="1" />
-      <rect x="572" y="204" width="5" height="68" rx="2.5" fill="#4E5E7E" />
-      <text class="mc-label" x="592" y="225" fill="#4E5E7E">◈ COMMUNITIES</text>
-      <text class="mc-val" x="592" y="245">GDG Algiers · PI USTHB</text>
-      <text class="mc-sub" x="592" y="262">OMC USTHB</text>
+        <g stroke="#6E733B" fill="#6E733B" fill-opacity="0.28" stroke-width="0.95" opacity="0.75">
+          <path d="M 27 56 Q 23 92 28 128 Q 31 164 25 202 Q 23 224 27 244" fill="none" />
+          <ellipse cx="22" cy="84" rx="5.5" ry="2.2" transform="rotate(-38 22 84)" />
+          <ellipse cx="32" cy="116" rx="5" ry="2.1" transform="rotate(32 32 116)" />
+          <ellipse cx="21" cy="154" rx="5.5" ry="2.2" transform="rotate(-35 21 154)" />
+          <ellipse cx="31" cy="186" rx="5" ry="2.1" transform="rotate(30 31 186)" />
+          <ellipse cx="22" cy="222" rx="4.8" ry="2" transform="rotate(-32 22 222)" />
+        </g>
+
+        <g transform="translate(0, 42)">
+          <rect x="17" y="4" width="21" height="21" rx="1" fill="#7D5468" stroke="#C99238" stroke-width="0.9" />
+          <text class="mc-init" x="27.5" y="18.5" text-anchor="middle">I</text>
+          <text class="mc-label" x="48" y="13" fill="#7D5468">EDUCATION</text>
+          <text class="mc-val" x="48" y="33">B.Sc. Computer Science (ISIL)</text>
+          <text class="mc-sub" x="48" y="48">USTHB · Algiers</text>
+        </g>
+
+        <g transform="translate(154, 102)" stroke="#B59B78" stroke-width="0.7" opacity="0.65">
+          <line x1="-106" y1="0" x2="-12" y2="0" />
+          <line x1="12" y1="0" x2="102" y2="0" />
+          <polygon points="0,-3.5 3.5,0 0,3.5 -3.5,0" fill="#C99238" stroke="none" />
+          <circle cx="-7" cy="0" r="1.1" fill="#8E765A" stroke="none" />
+          <circle cx="7" cy="0" r="1.1" fill="#8E765A" stroke="none" />
+        </g>
+
+        <g transform="translate(0, 114)">
+          <rect x="17" y="4" width="21" height="21" rx="1" fill="#B56558" stroke="#C99238" stroke-width="0.9" />
+          <text class="mc-init" x="27.5" y="18.5" text-anchor="middle">II</text>
+          <text class="mc-label" x="48" y="13" fill="#B56558">LEADERSHIP</text>
+          <text class="mc-val" x="48" y="31">Ex-Core Team &amp;</text>
+          <text class="mc-val" x="48" y="46">Social Media Lead</text>
+          <text class="mc-sub" x="48" y="61">AWS SBG USTHB</text>
+        </g>
+
+        <g transform="translate(154, 186)" stroke="#B59B78" stroke-width="0.7" opacity="0.65">
+          <line x1="-106" y1="0" x2="-12" y2="0" />
+          <line x1="12" y1="0" x2="102" y2="0" />
+          <polygon points="0,-3.5 3.5,0 0,3.5 -3.5,0" fill="#C99238" stroke="none" />
+          <circle cx="-7" cy="0" r="1.1" fill="#8E765A" stroke="none" />
+          <circle cx="7" cy="0" r="1.1" fill="#8E765A" stroke="none" />
+        </g>
+
+        <g transform="translate(0, 198)">
+          <rect x="17" y="4" width="21" height="21" rx="1" fill="#3D4C6A" stroke="#C99238" stroke-width="0.9" />
+          <text class="mc-init" x="27.5" y="18.5" text-anchor="middle">III</text>
+          <text class="mc-label" x="48" y="13" fill="#3D4C6A">COMMUNITIES</text>
+          <text class="mc-val" x="48" y="32" font-size="13">GDG Algiers · Project Initiative</text>
+          <text class="mc-val" x="48" y="48" font-size="13">Micro Club · Open Minds Club</text>
+        </g>
+
+        <g stroke="#7D5E3C" stroke-width="1.3" fill="none">
+          <path d="M 4 252 L 4 268 L 20 268" />
+          <path d="M 260 268 L 276 268 L 276 252" />
+        </g>
+        <g fill="#C99238">
+          <polygon points="10,259 13,262 10,265 7,262" />
+          <polygon points="270,259 273,262 270,265 267,262" />
+        </g>
+      </g>
     </g>
 
     
@@ -367,94 +410,197 @@
 
     
     <g transform="translate(0, 700)">
-      <rect x="36" y="20" width="166" height="24" rx="12" fill="#4E5E7E" />
-      <text class="sec-pill" x="119" y="36" text-anchor="middle">◈ STACK &amp; TOOLKIT</text>
-      <line x1="216" y1="32" x2="682" y2="32" stroke="#C9C5CE" stroke-width="1" />
-      <text class="sec-meta" x="844" y="35.5" text-anchor="end">4 DOMAINS · 30 ITEMS</text>
+      <rect x="36" y="18" width="174" height="24" rx="2" fill="#3D4C6A" stroke="#252F42" stroke-width="0.8" />
+      <text class="sec-pill" x="123" y="33.5" text-anchor="middle">◈ STACK &amp; TOOLKIT</text>
+      <line x1="224" y1="30" x2="844" y2="30" stroke="#BFA88B" stroke-width="0.9" />
+      <polygon points="844,26.5 847.5,30 844,33.5 840.5,30" fill="#3D4C6A" opacity="0.75" />
 
-      
-      <rect x="36" y="64" width="808" height="64" rx="10" fill="#F6EAE6" fill-opacity="0.92" stroke="#DFC3BB" stroke-width="1" />
-      <rect x="36" y="64" width="6" height="64" rx="3" fill="#C47B6E" />
-      <line x1="196" y1="74" x2="196" y2="118" stroke="#E0C6BE" stroke-width="1" />
-      <text class="lane-title" x="56" y="92" fill="#A65548">FRONTEND &amp; UI/UX</text>
-      <text class="lane-sub" x="56" y="110">Interfaces &amp; Systems</text>
-      <rect x="214" y="73" width="66" height="20" rx="10" fill="#FBF7F0" stroke="#DFC3BB" stroke-width="0.9" /><text class="chip-text" x="247" y="86.5" text-anchor="middle">Next.js</text>
-      <rect x="288" y="73" width="56" height="20" rx="10" fill="#FBF7F0" stroke="#DFC3BB" stroke-width="0.9" /><text class="chip-text" x="316" y="86.5" text-anchor="middle">React</text>
-      <rect x="352" y="73" width="88" height="20" rx="10" fill="#FBF7F0" stroke="#DFC3BB" stroke-width="0.9" /><text class="chip-text" x="396" y="86.5" text-anchor="middle">JavaScript</text>
-      <rect x="448" y="73" width="104" height="20" rx="10" fill="#FBF7F0" stroke="#DFC3BB" stroke-width="0.9" /><text class="chip-text" x="500" y="86.5" text-anchor="middle">HTML5 / CSS3</text>
-      <rect x="214" y="99" width="118" height="20" rx="10" fill="#FBF7F0" stroke="#DFC3BB" stroke-width="0.9" /><text class="chip-text" x="273" y="112.5" text-anchor="middle">Design Systems</text>
-      <rect x="340" y="99" width="96" height="20" rx="10" fill="#FBF7F0" stroke="#DFC3BB" stroke-width="0.9" /><text class="chip-text" x="388" y="112.5" text-anchor="middle">Wireframing</text>
-      <rect x="444" y="99" width="56" height="20" rx="10" fill="#FBF7F0" stroke="#DFC3BB" stroke-width="0.9" /><text class="chip-text" x="472" y="112.5" text-anchor="middle">Figma</text>
-      <rect x="508" y="99" width="136" height="20" rx="10" fill="#FBF7F0" stroke="#DFC3BB" stroke-width="0.9" /><text class="chip-text" x="576" y="112.5" text-anchor="middle">Adobe Illustrator</text>
-      <g opacity="0.45" transform="translate(716, 76)">
-        <rect x="0" y="6" width="58" height="34" rx="4" fill="#FBF7F0" stroke="#C47B6E" stroke-width="1" />
-        <rect x="34" y="0" width="60" height="34" rx="4" fill="#C47B6E" fill-opacity="0.16" stroke="#C47B6E" stroke-width="1" />
-        <circle cx="46" cy="11" r="3" fill="#C47B6E" />
-        <line x1="54" y1="11" x2="84" y2="11" stroke="#C47B6E" stroke-width="1.2" stroke-linecap="round" />
+      <rect x="36" y="54" width="808" height="314" rx="2" fill="#FBF5EC" fill-opacity="0.72" stroke="#B59B78" stroke-width="1" stroke-opacity="0.75" />
+      <rect x="42" y="60" width="796" height="302" rx="1" fill="none" stroke="#B59B78" stroke-width="0.5" stroke-opacity="0.4" />
+
+      <line x1="344" y1="60" x2="344" y2="362" stroke="#8E765A" stroke-width="0.6" stroke-opacity="0.26" />
+      <line x1="536" y1="60" x2="536" y2="362" stroke="#8E765A" stroke-width="0.6" stroke-opacity="0.26" />
+      <line x1="42" y1="211" x2="344" y2="211" stroke="#8E765A" stroke-width="0.6" stroke-dasharray="3 4" stroke-opacity="0.26" />
+      <line x1="536" y1="211" x2="838" y2="211" stroke="#8E765A" stroke-width="0.6" stroke-dasharray="3 4" stroke-opacity="0.26" />
+
+      <g fill="none" stroke-width="1.1" opacity="0.85">
+        <polyline points="326,120 356,120 374,132" stroke="#8A4842" />
+        <circle cx="326" cy="120" r="2.4" fill="#8A4842" />
+
+        <polyline points="554,144 524,144 506,178" stroke="#3D4C6A" />
+        <circle cx="554" cy="144" r="2.4" fill="#3D4C6A" />
+
+        <polyline points="326,274 356,274 374,232" stroke="#8C5324" />
+        <circle cx="326" cy="274" r="2.4" fill="#8C5324" />
+
+        <polyline points="554,284 524,284 506,282" stroke="#535A2D" />
+        <circle cx="554" cy="284" r="2.4" fill="#535A2D" />
       </g>
 
-      
-      <rect x="36" y="140" width="808" height="64" rx="10" fill="#E8ECF3" fill-opacity="0.92" stroke="#C6CDD9" stroke-width="1" />
-      <rect x="36" y="140" width="6" height="64" rx="3" fill="#4E5E7E" />
-      <line x1="196" y1="150" x2="196" y2="194" stroke="#C6CDD9" stroke-width="1" />
-      <text class="lane-title" x="56" y="168" fill="#3D4C6A">BACKEND &amp; SYSTEMS</text>
-      <text class="lane-sub" x="56" y="186">APIs &amp; Low-Level</text>
-      <rect x="214" y="149" width="62" height="20" rx="10" fill="#FBF7F0" stroke="#C6CDD9" stroke-width="0.9" /><text class="chip-text" x="245" y="162.5" text-anchor="middle">Python</text>
-      <rect x="284" y="149" width="68" height="20" rx="10" fill="#FBF7F0" stroke="#C6CDD9" stroke-width="0.9" /><text class="chip-text" x="318" y="162.5" text-anchor="middle">FastAPI</text>
-      <rect x="360" y="149" width="64" height="20" rx="10" fill="#FBF7F0" stroke="#C6CDD9" stroke-width="0.9" /><text class="chip-text" x="392" y="162.5" text-anchor="middle">Django</text>
-      <rect x="432" y="149" width="64" height="20" rx="10" fill="#FBF7F0" stroke="#C6CDD9" stroke-width="0.9" /><text class="chip-text" x="464" y="162.5" text-anchor="middle">NestJS</text>
-      <rect x="504" y="149" width="82" height="20" rx="10" fill="#FBF7F0" stroke="#C6CDD9" stroke-width="0.9" /><text class="chip-text" x="545" y="162.5" text-anchor="middle">REST APIs</text>
-      <rect x="214" y="175" width="102" height="20" rx="10" fill="#FBF7F0" stroke="#C6CDD9" stroke-width="0.9" /><text class="chip-text" x="265" y="188.5" text-anchor="middle">Discord Bots</text>
-      <rect x="324" y="175" width="36" height="20" rx="10" fill="#FBF7F0" stroke="#C6CDD9" stroke-width="0.9" /><text class="chip-text" x="342" y="188.5" text-anchor="middle">C</text>
-      <rect x="368" y="175" width="112" height="20" rx="10" fill="#FBF7F0" stroke="#C6CDD9" stroke-width="0.9" /><text class="chip-text" x="424" y="188.5" text-anchor="middle">8086 Assembly</text>
-      <rect x="488" y="175" width="102" height="20" rx="10" fill="#FBF7F0" stroke="#C6CDD9" stroke-width="0.9" /><text class="chip-text" x="539" y="188.5" text-anchor="middle">Flex &amp; Bison</text>
-      <g opacity="0.45" transform="translate(718, 151)">
-        <rect x="0" y="0" width="92" height="42" rx="5" fill="#FBF7F0" stroke="#4E5E7E" stroke-width="1" />
-        <path d="M 14 14 L 22 20 L 14 26" fill="none" stroke="#4E5E7E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-        <line x1="29" y1="26" x2="46" y2="26" stroke="#4E5E7E" stroke-width="1.4" stroke-linecap="round" />
-        <circle cx="80" cy="10" r="2.2" fill="#4E5E7E" />
-      </g>
-
-      
-      <rect x="36" y="216" width="808" height="64" rx="10" fill="#F7ECDF" fill-opacity="0.92" stroke="#E2C7A8" stroke-width="1" />
-      <rect x="36" y="216" width="6" height="64" rx="3" fill="#C87E43" />
-      <line x1="196" y1="226" x2="196" y2="270" stroke="#E2C7A8" stroke-width="1" />
-      <text class="lane-title" x="56" y="244" fill="#A0602B">CLOUD &amp; DATA</text>
-      <text class="lane-sub" x="56" y="262">Infra &amp; Stores</text>
-      <rect x="214" y="225" width="48" height="20" rx="10" fill="#FBF7F0" stroke="#E2C7A8" stroke-width="0.9" /><text class="chip-text" x="238" y="238.5" text-anchor="middle">AWS</text>
-      <rect x="270" y="225" width="62" height="20" rx="10" fill="#FBF7F0" stroke="#E2C7A8" stroke-width="0.9" /><text class="chip-text" x="301" y="238.5" text-anchor="middle">Docker</text>
-      <rect x="340" y="225" width="156" height="20" rx="10" fill="#FBF7F0" stroke="#E2C7A8" stroke-width="0.9" /><text class="chip-text" x="418" y="238.5" text-anchor="middle">Linux (Ubuntu / WSL)</text>
-      <rect x="504" y="225" width="44" height="20" rx="10" fill="#FBF7F0" stroke="#E2C7A8" stroke-width="0.9" /><text class="chip-text" x="526" y="238.5" text-anchor="middle">Git</text>
-      <rect x="556" y="225" width="62" height="20" rx="10" fill="#FBF7F0" stroke="#E2C7A8" stroke-width="0.9" /><text class="chip-text" x="587" y="238.5" text-anchor="middle">Vercel</text>
-      <rect x="214" y="251" width="142" height="20" rx="10" fill="#FBF7F0" stroke="#E2C7A8" stroke-width="0.9" /><text class="chip-text" x="285" y="264.5" text-anchor="middle">Relational &amp; NoSQL</text>
-      <rect x="364" y="251" width="142" height="20" rx="10" fill="#FBF7F0" stroke="#E2C7A8" stroke-width="0.9" /><text class="chip-text" x="435" y="264.5" text-anchor="middle">Query Optimization</text>
-      <g opacity="0.46" transform="translate(718, 227)" fill="none" stroke="#C87E43" stroke-width="1">
-        <path d="M 18 28 H 58 A 10 10 0 0 0 58 10 A 14 14 0 0 0 32 8 A 9 9 0 0 0 18 28 Z" fill="#C87E43" fill-opacity="0.14" />
-        <ellipse cx="78" cy="14" rx="14" ry="4.5" fill="#FBF7F0" />
-        <path d="M 64 14 V 34 A 14 4.5 0 0 0 92 34 V 14" fill="#C87E43" fill-opacity="0.12" />
-      </g>
-
-      
-      <rect x="36" y="292" width="808" height="64" rx="10" fill="#ECEFE3" fill-opacity="0.92" stroke="#C8CDB4" stroke-width="1" />
-      <rect x="36" y="292" width="6" height="64" rx="3" fill="#6E733B" />
-      <line x1="196" y1="302" x2="196" y2="346" stroke="#C8CDB4" stroke-width="1" />
-      <text class="lane-title" x="56" y="320" fill="#555A29">AI &amp; ML / DL</text>
-      <text class="lane-sub" x="56" y="338">ML, DL &amp; RAG</text>
-      <rect x="214" y="301" width="130" height="20" rx="10" fill="#FBF7F0" stroke="#C8CDB4" stroke-width="0.9" /><text class="chip-text" x="279" y="314.5" text-anchor="middle">Machine Learning</text>
-      <rect x="352" y="301" width="110" height="20" rx="10" fill="#FBF7F0" stroke="#C8CDB4" stroke-width="0.9" /><text class="chip-text" x="407" y="314.5" text-anchor="middle">Deep Learning</text>
-      <rect x="470" y="301" width="58" height="20" rx="10" fill="#FBF7F0" stroke="#C8CDB4" stroke-width="0.9" /><text class="chip-text" x="499" y="314.5" text-anchor="middle">NumPy</text>
-      <rect x="214" y="327" width="110" height="20" rx="10" fill="#FBF7F0" stroke="#C8CDB4" stroke-width="0.9" /><text class="chip-text" x="269" y="340.5" text-anchor="middle">RAG Pipelines</text>
-      <rect x="332" y="327" width="130" height="20" rx="10" fill="#FBF7F0" stroke="#C8CDB4" stroke-width="0.9" /><text class="chip-text" x="397" y="340.5" text-anchor="middle">LLM Integrations</text>
-      <rect x="470" y="327" width="110" height="20" rx="10" fill="#FBF7F0" stroke="#C8CDB4" stroke-width="0.9" /><text class="chip-text" x="525" y="340.5" text-anchor="middle">Vector Search</text>
-      <g opacity="0.52" transform="translate(722, 303)">
-        <g stroke="#6E733B" stroke-width="0.9" stroke-dasharray="2 2">
-          <line x1="12" y1="30" x2="36" y2="10" /><line x1="36" y1="10" x2="66" y2="20" />
-          <line x1="12" y1="30" x2="48" y2="36" /><line x1="48" y1="36" x2="66" y2="20" />
-          <line x1="66" y1="20" x2="88" y2="8" /><line x1="66" y1="20" x2="84" y2="36" />
+      <g transform="translate(440, 211)">
+        <g stroke="#8E765A" stroke-width="0.7" stroke-dasharray="2 3" opacity="0.55">
+          <line x1="0" y1="-108" x2="0" y2="108" />
+          <line x1="-66" y1="-74" x2="-66" y2="74" />
+          <line x1="66" y1="-74" x2="66" y2="74" />
         </g>
-        <circle cx="12" cy="30" r="3.2" fill="#FBF7F0" stroke="#6E733B" stroke-width="1.2" />
-        <circle cx="36" cy="10" r="3.8" fill="#6E733B" />
-        <circle cx="66" cy="20" r="4.5" fill="#C87E43" stroke="#FBF7F0" stroke-width="1.2" />
+
+        <g transform="translate(0, 72)">
+          <polygon points="0,-24 66,0 0,24 -66,0" fill="#ECEFE3" stroke="#3F4520" stroke-width="1.6" stroke-linejoin="miter" />
+          <polygon points="0,24 66,0 66,9 0,33" fill="#535A2D" fill-opacity="0.32" stroke="#3F4520" stroke-width="1.1" stroke-linejoin="miter" />
+          <polygon points="0,24 -66,0 -66,9 0,33" fill="#535A2D" fill-opacity="0.18" stroke="#3F4520" stroke-width="1.1" stroke-linejoin="miter" />
+          <g stroke="#2F3517" stroke-width="1.6" stroke-linecap="round">
+            <line x1="-22" y1="0" x2="0" y2="-9" />
+            <line x1="0" y1="-9" x2="22" y2="0" />
+            <line x1="-22" y1="0" x2="0" y2="9" />
+            <line x1="0" y1="9" x2="22" y2="0" />
+            <line x1="-22" y1="0" x2="22" y2="0" stroke-opacity="0.45" stroke-width="1" />
+          </g>
+          <circle cx="-22" cy="0" r="3.2" fill="#FAF4EC" stroke="#2F3517" stroke-width="1.6" />
+          <circle cx="0" cy="-9" r="3.2" fill="#3F4520" />
+          <circle cx="0" cy="9" r="3.2" fill="#3F4520" />
+          <circle cx="22" cy="0" r="3.5" fill="#C87E43" stroke="#2F3517" stroke-width="1.5" />
+          <text x="0" y="48" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="8.5" letter-spacing="1.6" font-weight="700" fill="#3F4520">IV · AI / ML</text>
+        </g>
+
+        <g transform="translate(0, 22)">
+          <polygon points="0,-24 66,0 0,24 -66,0" fill="#F7ECDF" stroke="#6F411A" stroke-width="1.6" stroke-linejoin="miter" />
+          <polygon points="0,24 66,0 66,9 0,33" fill="#8C5324" fill-opacity="0.32" stroke="#6F411A" stroke-width="1.1" stroke-linejoin="miter" />
+          <polygon points="0,24 -66,0 -66,9 0,33" fill="#8C5324" fill-opacity="0.18" stroke="#6F411A" stroke-width="1.1" stroke-linejoin="miter" />
+          <polygon points="-20,5 0,-2 20,5 0,12" fill="#8C5324" fill-opacity="0.35" stroke="#6F411A" stroke-width="1.35" />
+          <polygon points="-20,-1 0,-8 20,-1 0,6" fill="#FAF4EC" stroke="#6F411A" stroke-width="1.35" />
+          <polygon points="-20,-7 0,-14 20,-7 0,0" fill="#8C5324" stroke="#6F411A" stroke-width="1.2" />
+        </g>
+
+        <g transform="translate(0, -28)">
+          <polygon points="0,-24 66,0 0,24 -66,0" fill="#E8ECF3" stroke="#28354D" stroke-width="1.6" stroke-linejoin="miter" />
+          <polygon points="0,24 66,0 66,9 0,33" fill="#3D4C6A" fill-opacity="0.32" stroke="#28354D" stroke-width="1.1" stroke-linejoin="miter" />
+          <polygon points="0,24 -66,0 -66,9 0,33" fill="#3D4C6A" fill-opacity="0.18" stroke="#28354D" stroke-width="1.1" stroke-linejoin="miter" />
+          <polyline points="-16,-5 -4,0 -16,5" fill="none" stroke="#28354D" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter" />
+          <line x1="2" y1="5" x2="17" y2="5" stroke="#28354D" stroke-width="2.4" stroke-linecap="square" />
+        </g>
+
+        <g transform="translate(0, -78)">
+          <text x="0" y="-33" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="8.5" letter-spacing="1.6" font-weight="700" fill="#6E3530">I · INTERFACE</text>
+          <polygon points="0,-24 66,0 0,24 -66,0" fill="#F6E9E6" stroke="#6E3530" stroke-width="1.65" stroke-linejoin="miter" />
+          <polygon points="0,24 66,0 66,9 0,33" fill="#8A4842" fill-opacity="0.32" stroke="#6E3530" stroke-width="1.1" stroke-linejoin="miter" />
+          <polygon points="0,24 -66,0 -66,9 0,33" fill="#8A4842" fill-opacity="0.18" stroke="#6E3530" stroke-width="1.1" stroke-linejoin="miter" />
+          <polygon points="-25,-2 0,-11.5 25,-2 0,7.5" fill="#FAF4EC" stroke="#6E3530" stroke-width="1.5" stroke-linejoin="miter" />
+          <polygon points="-25,-2 -13,-6.5 12,3 0,7.5" fill="#8A4842" fill-opacity="0.28" stroke="#6E3530" stroke-width="1.1" />
+          <line x1="-13" y1="-6.5" x2="12" y2="3" stroke="#6E3530" stroke-width="1.3" />
+          <circle cx="-1" cy="-6" r="1.4" fill="#6E3530" />
+          <circle cx="4" cy="-4" r="1.4" fill="#6E3530" />
+        </g>
+      </g>
+
+      <g transform="translate(64, 78)">
+        <g transform="translate(0, 0)">
+          <rect x="0" y="0" width="32" height="32" rx="2" fill="#F6E9E6" stroke="#8A4842" stroke-width="1.3" />
+          <rect x="5" y="7" width="22" height="18" fill="#FAF5ED" stroke="#8A4842" stroke-width="1.4" stroke-linejoin="miter" />
+          <line x1="5" y1="12" x2="27" y2="12" stroke="#8A4842" stroke-width="1.4" />
+          <rect x="6.5" y="13.5" width="5.5" height="10" fill="#8A4842" fill-opacity="0.22" />
+          <line x1="15" y1="16" x2="24" y2="16" stroke="#8A4842" stroke-width="1.3" stroke-linecap="square" />
+          <line x1="15" y1="20" x2="21" y2="20" stroke="#8A4842" stroke-width="1.3" stroke-linecap="square" />
+          <rect x="7" y="8.8" width="2" height="1.5" fill="#8A4842" />
+          <rect x="10.5" y="8.8" width="2" height="1.5" fill="#8A4842" />
+        </g>
+        <text x="42" y="12" class="lane-title" fill="#8A4842">I.  FRONTEND &amp; UI/UX</text>
+        <text x="42" y="26" class="lane-sub" fill="#7A5B56">Interfaces &amp; Design Systems</text>
+        <line x1="0" y1="40" x2="262" y2="40" stroke="#8A4842" stroke-width="0.8" stroke-opacity="0.45" />
+
+        <text x="0" y="61" font-family="&#39;EB Garamond&#39;, &#39;Palatino Linotype&#39;, Georgia, serif" font-size="14" font-style="italic" fill="#2B2118">
+          Next.js · React · JavaScript · HTML5 / CSS3
+        </text>
+        <text x="0" y="82" font-family="&#39;EB Garamond&#39;, &#39;Palatino Linotype&#39;, Georgia, serif" font-size="14" font-style="italic" fill="#4A3932">
+          Design Systems · Wireframing
+        </text>
+        <text x="0" y="103" font-family="&#39;EB Garamond&#39;, &#39;Palatino Linotype&#39;, Georgia, serif" font-size="14" font-style="italic" fill="#4A3932">
+          Figma · Adobe Illustrator
+        </text>
+      </g>
+
+      <g transform="translate(554, 78)">
+        <g transform="translate(230, 0)">
+          <rect x="0" y="0" width="32" height="32" rx="2" fill="#E8ECF3" stroke="#3D4C6A" stroke-width="1.3" />
+          <rect x="5" y="7" width="22" height="18" fill="#FAF5ED" stroke="#3D4C6A" stroke-width="1.4" stroke-linejoin="miter" />
+          <line x1="5" y1="11.5" x2="27" y2="11.5" stroke="#3D4C6A" stroke-width="1.2" />
+          <polyline points="9.5,15.5 14,18.5 9.5,21.5" fill="none" stroke="#3D4C6A" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter" />
+          <line x1="16" y1="21.5" x2="22" y2="21.5" stroke="#3D4C6A" stroke-width="1.6" stroke-linecap="square" />
+        </g>
+        <text x="220" y="12" text-anchor="end" class="lane-title" fill="#3D4C6A">II.  BACKEND &amp; SYSTEMS</text>
+        <text x="220" y="26" text-anchor="end" class="lane-sub" fill="#5A6375">APIs, Bots &amp; Low-Level</text>
+        <line x1="0" y1="40" x2="262" y2="40" stroke="#3D4C6A" stroke-width="0.8" stroke-opacity="0.45" />
+
+        <text x="262" y="61" text-anchor="end" font-family="&#39;EB Garamond&#39;, &#39;Palatino Linotype&#39;, Georgia, serif" font-size="14" font-style="italic" fill="#2B2118">
+          Python · FastAPI · Django · NestJS
+        </text>
+        <text x="262" y="82" text-anchor="end" font-family="&#39;EB Garamond&#39;, &#39;Palatino Linotype&#39;, Georgia, serif" font-size="14" font-style="italic" fill="#3B4252">
+          REST APIs · Discord Bots
+        </text>
+        <text x="262" y="103" text-anchor="end" font-family="&#39;EB Garamond&#39;, &#39;Palatino Linotype&#39;, Georgia, serif" font-size="14" font-style="italic" fill="#3B4252">
+          C · 8086 Assembly · Flex &amp; Bison
+        </text>
+      </g>
+
+      <g transform="translate(64, 232)">
+        <g transform="translate(0, 0)">
+          <rect x="0" y="0" width="32" height="32" rx="2" fill="#F7ECDF" stroke="#8C5324" stroke-width="1.3" />
+          <path d="M 8 15 H 23 A 3.5 3.5 0 0 0 22.2 8.2 A 5.2 5.2 0 0 0 12.6 7.5 A 3.8 3.8 0 0 0 8 15 Z" fill="#FAF5ED" stroke="#8C5324" stroke-width="1.4" stroke-linejoin="miter" />
+          <ellipse cx="16" cy="19.5" rx="7.5" ry="2.2" fill="#FAF5ED" stroke="#8C5324" stroke-width="1.3" />
+          <path d="M 8.5 19.5 V 25 A 7.5 2.2 0 0 0 23.5 25 V 19.5" fill="none" stroke="#8C5324" stroke-width="1.3" />
+          <path d="M 8.5 22.3 A 7.5 2 0 0 0 23.5 22.3" fill="none" stroke="#8C5324" stroke-width="1.1" />
+        </g>
+        <text x="42" y="12" class="lane-title" fill="#8C5324">III.  CLOUD &amp; DATA</text>
+        <text x="42" y="26" class="lane-sub" fill="#7D6248">Infrastructure &amp; Databases</text>
+        <line x1="0" y1="40" x2="262" y2="40" stroke="#8C5324" stroke-width="0.8" stroke-opacity="0.45" />
+
+        <text x="0" y="61" font-family="&#39;EB Garamond&#39;, &#39;Palatino Linotype&#39;, Georgia, serif" font-size="14" font-style="italic" fill="#2B2118">
+          AWS · Docker · Linux (Ubuntu / WSL)
+        </text>
+        <text x="0" y="82" font-family="&#39;EB Garamond&#39;, &#39;Palatino Linotype&#39;, Georgia, serif" font-size="14" font-style="italic" fill="#4A3828">
+          Git · Vercel
+        </text>
+        <text x="0" y="103" font-family="&#39;EB Garamond&#39;, &#39;Palatino Linotype&#39;, Georgia, serif" font-size="14" font-style="italic" fill="#4A3828">
+          Relational &amp; NoSQL · Query Optimization
+        </text>
+      </g>
+
+      <g transform="translate(554, 232)">
+        <g transform="translate(230, 0)">
+          <rect x="0" y="0" width="32" height="32" rx="2" fill="#ECEFE3" stroke="#535A2D" stroke-width="1.3" />
+          <g stroke="#535A2D" stroke-width="1.2">
+            <line x1="8" y1="10" x2="16" y2="10" />
+            <line x1="8" y1="10" x2="16" y2="22" />
+            <line x1="8" y1="22" x2="16" y2="10" />
+            <line x1="8" y1="22" x2="16" y2="22" />
+            <line x1="16" y1="10" x2="24" y2="16" />
+            <line x1="16" y1="22" x2="24" y2="16" />
+          </g>
+          <circle cx="8" cy="10" r="2.4" fill="#FAF5ED" stroke="#535A2D" stroke-width="1.3" />
+          <circle cx="8" cy="22" r="2.4" fill="#FAF5ED" stroke="#535A2D" stroke-width="1.3" />
+          <circle cx="16" cy="10" r="2.4" fill="#535A2D" />
+          <circle cx="16" cy="22" r="2.4" fill="#535A2D" />
+          <circle cx="24" cy="16" r="2.8" fill="#C87E43" stroke="#535A2D" stroke-width="1.2" />
+        </g>
+        <text x="220" y="12" text-anchor="end" class="lane-title" fill="#535A2D">IV.  AI &amp; ML / DL</text>
+        <text x="220" y="26" text-anchor="end" class="lane-sub" fill="#636947">Models, LLMs &amp; RAG</text>
+        <line x1="0" y1="40" x2="262" y2="40" stroke="#535A2D" stroke-width="0.8" stroke-opacity="0.45" />
+
+        <text x="262" y="61" text-anchor="end" font-family="&#39;EB Garamond&#39;, &#39;Palatino Linotype&#39;, Georgia, serif" font-size="14" font-style="italic" fill="#2B2118">
+          Machine Learning · Deep Learning
+        </text>
+        <text x="262" y="82" text-anchor="end" font-family="&#39;EB Garamond&#39;, &#39;Palatino Linotype&#39;, Georgia, serif" font-size="14" font-style="italic" fill="#3C4223">
+          NumPy · RAG Pipelines
+        </text>
+        <text x="262" y="103" text-anchor="end" font-family="&#39;EB Garamond&#39;, &#39;Palatino Linotype&#39;, Georgia, serif" font-size="14" font-style="italic" fill="#3C4223">
+          LLM Integrations · Vector Search
+        </text>
+      </g>
+
+      <g stroke="#8E765A" stroke-width="1.1" fill="none" opacity="0.7">
+        <path d="M 36 68 L 36 54 L 50 54" />
+        <path d="M 830 54 L 844 54 L 844 68" />
+        <path d="M 36 354 L 36 368 L 50 368" />
+        <path d="M 830 368 L 844 368 L 844 354" />
       </g>
     </g>
 
@@ -473,107 +619,259 @@
 
     
     <g>
-      <rect x="36" y="1146" width="166" height="24" rx="12" fill="#C47B6E" />
-      <text class="sec-pill" x="119" y="1162" text-anchor="middle">❖ SELECTED WORK</text>
-      <line x1="216" y1="1158" x2="716" y2="1158" stroke="#DEC5BA" stroke-width="1" />
-      <text class="sec-meta" x="844" y="1161.5" text-anchor="end">4 HIGHLIGHTS · 01–04</text>
+      <rect x="36" y="1146" width="174" height="24" rx="2" fill="#7D4A3F" stroke="#532E27" stroke-width="0.8" />
+      <text class="sec-pill" x="123" y="1161.5" text-anchor="middle">❖ SELECTED WORK</text>
+      <line x1="224" y1="1158" x2="844" y2="1158" stroke="#C7B29B" stroke-width="1" />
+      <polygon points="844,1154.5 847.5,1158 844,1161.5 840.5,1158" fill="#7D4A3F" opacity="0.7" />
 
       
-      <g clip-path="url(#card1Clip)">
-        <rect x="36" y="1194" width="396" height="178" fill="#F7ECDF" />
-        <rect x="36" y="1194" width="396" height="178" fill="url(#awningStripes)" />
-        <rect x="36" y="1194" width="396" height="4" fill="#C87E43" />
-        <text class="ghost-num" x="418" y="1272" text-anchor="end" fill="#C87E43" opacity="0.11">01</text>
-        <g opacity="0.26" fill="none" stroke="#A86631" stroke-width="1">
-          <path d="M 326 1338 H 398 A 14 14 0 0 0 398 1312 A 20 20 0 0 0 356 1308 A 12 12 0 0 0 326 1338 Z" fill="#C87E43" fill-opacity="0.18" />
+      <g>
+        <rect x="36" y="1198" width="188" height="396" rx="2" fill="#FBF5EC" stroke="#8C6239" stroke-width="1" stroke-opacity="0.75" />
+        <rect x="40" y="1202" width="180" height="388" rx="1" fill="none" stroke="#8C6239" stroke-width="0.5" stroke-opacity="0.35" />
+
+        <text class="p-num" x="48" y="1221" fill="#8C5324">I.</text>
+        <circle cx="204" cy="1216" r="10.5" fill="#C87E43" />
+        <circle cx="204" cy="1216" r="6" fill="none" stroke="#FAF4EC" stroke-width="1" />
+        <circle cx="204" cy="1216" r="1.8" fill="#FAF4EC" />
+
+        <g clip-path="url(#artClip1)">
+          <rect x="44" y="1234" width="172" height="168" fill="url(#plate1Sky)" />
+          <rect x="44" y="1234" width="172" height="168" fill="url(#hatchOchre)" />
+
+          <path d="M 152 1266 H 192 A 7 7 0 0 0 190 1252.5 A 10 10 0 0 0 171 1250 A 7.5 7.5 0 0 0 152 1266 Z" fill="#FAF4EC" stroke="#6F3F1D" stroke-width="1.2" />
+
+          <rect x="60" y="1282" width="140" height="94" rx="3" fill="#FAF4EC" stroke="#5D371B" stroke-width="1.4" />
+          <rect x="60" y="1282" width="140" height="18" rx="2" fill="#8C5324" />
+          <circle cx="71" cy="1291" r="2.2" fill="#FAF4EC" />
+          <circle cx="80" cy="1291" r="2.2" fill="#E7C29E" />
+          <text x="90" y="1294" font-family="ui-monospace, Menlo, monospace" font-size="7.5" font-weight="700" fill="#FAF4EC">#join-us</text>
+
+          <rect x="60" y="1300" width="32" height="76" fill="#EEDBC5" />
+          <line x1="92" y1="1300" x2="92" y2="1376" stroke="#8C5324" stroke-width="0.9" />
+          <rect x="66" y="1308" width="20" height="4" fill="#8C5324" opacity="0.65" />
+          <rect x="66" y="1317" width="16" height="4" fill="#8C5324" opacity="0.4" />
+          <rect x="66" y="1326" width="18" height="4" fill="#8C5324" opacity="0.4" />
+          <rect x="66" y="1335" width="14" height="4" fill="#8C5324" opacity="0.4" />
+
+          <rect x="100" y="1309" width="14" height="14" rx="2" fill="#C87E43" />
+          <circle cx="105" cy="1315.5" r="1.4" fill="#FAF4EC" />
+          <circle cx="109" cy="1315.5" r="1.4" fill="#FAF4EC" />
+          <line x1="120" y1="1313" x2="180" y2="1313" stroke="#5D371B" stroke-width="1.6" />
+          <line x1="120" y1="1319" x2="162" y2="1319" stroke="#8C5324" stroke-width="1.1" opacity="0.65" />
+
+          <rect x="100" y="1332" width="90" height="34" rx="2" fill="#F4E3CE" stroke="#8C5324" stroke-width="1" />
+          <rect x="100" y="1332" width="3.5" height="34" fill="#C87E43" />
+          <line x1="110" y1="1342" x2="164" y2="1342" stroke="#5D371B" stroke-width="1.3" />
+          <rect x="110" y="1349" width="34" height="10" rx="1.5" fill="#8C5324" />
+          <text x="127" y="1356.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="6.2" font-weight="700" fill="#FAF4EC">APPLY</text>
+
+          <circle cx="72" cy="1258" r="14" fill="#5D371B" stroke="#FAF4EC" stroke-width="1.2" />
+          <path d="M 65 1258 L 76 1252 V 1264 L 65 1258 Z" fill="#FAF4EC" />
+          <path d="M 79 1255 Q 81.5 1258 79 1261" fill="none" stroke="#E7C29E" stroke-width="1.2" />
         </g>
-        <rect x="50" y="1260" width="318" height="98" rx="6" fill="#F7ECDF" fill-opacity="0.62" />
+        <rect x="44" y="1234" width="172" height="168" fill="none" stroke="#8C5324" stroke-width="0.9" />
+
+        <rect x="64" y="1391" width="132" height="22" rx="1" fill="#8C5324" stroke="#FAF5ED" stroke-width="1" />
+        <text class="p-tab" x="130" y="1405.5" text-anchor="middle">AWS SBG USTHB</text>
+
+        <text class="p-title" x="50" y="1438">Community</text>
+        <text class="p-title" x="50" y="1457">Infra &amp; Brand</text>
+        <text class="p-body" x="50" y="1482">Ex-Core Team &amp; Social</text>
+        <text class="p-body" x="50" y="1498">Media Lead. Built a</text>
+        <text class="p-body" x="50" y="1514">recruitment bot, Discord</text>
+        <text class="p-body" x="50" y="1530">flow &amp; brand teasers.</text>
+
+        <line x1="50" y1="1558" x2="210" y2="1558" stroke="#8C6239" stroke-width="0.6" stroke-opacity="0.35" />
+        <text class="p-tags" x="50" y="1576" fill="#8C5324">PYTHON · BOTS · BRAND</text>
       </g>
-      <rect x="36" y="1194" width="396" height="178" rx="10" fill="none" stroke="#E0C4A5" stroke-width="1.1" />
-      <rect x="56" y="1212" width="152" height="20" rx="10" fill="#B56E35" />
-      <text class="c-badge" x="132" y="1225.5" text-anchor="middle">01 · AWS SBG USTHB</text>
-      <text class="c-title" x="56" y="1254">Community Infrastructure &amp; Brand</text>
-      <text class="c-tags" x="56" y="1272" fill="#9E5E2A">Python  ·  Automation  ·  Visual Identity</text>
-      <text class="c-body" x="56" y="1296">Core Team Member &amp; Social Media Lead for the AWS</text>
-      <text class="c-body" x="56" y="1314">Student Builder Group at USTHB. Built a custom</text>
-      <text class="c-body" x="56" y="1332">recruitment bot, structured the Discord server, and</text>
-      <text class="c-body" x="56" y="1350">designed official teasers and brand announcements.</text>
 
       
-      <g clip-path="url(#card2Clip)">
-        <rect x="448" y="1194" width="396" height="178" fill="#F6E9E6" />
-        <rect x="448" y="1194" width="396" height="4" fill="#C47B6E" />
-        <text class="ghost-num" x="830" y="1272" text-anchor="end" fill="#B85F56" opacity="0.11">02</text>
-        <g opacity="0.26">
-          <rect x="734" y="1294" width="92" height="58" rx="6" fill="#FBF7F0" stroke="#C47B6E" stroke-width="1" />
-          <circle cx="744" cy="1303" r="2" fill="#C47B6E" /><circle cx="751" cy="1303" r="2" fill="#C87E43" />
-          <line x1="742" y1="1316" x2="812" y2="1316" stroke="#C47B6E" stroke-width="1.2" stroke-linecap="round" />
+      <g>
+        <rect x="242" y="1228" width="188" height="396" rx="2" fill="#FBF5EC" stroke="#8A4842" stroke-width="1" stroke-opacity="0.75" />
+        <rect x="246" y="1232" width="180" height="388" rx="1" fill="none" stroke="#8A4842" stroke-width="0.5" stroke-opacity="0.35" />
+
+        <text class="p-num" x="254" y="1251" fill="#8A4842">II.</text>
+        <circle cx="410" cy="1246" r="10.5" fill="#B26256" />
+        <polygon points="410,1239.5 416,1246 410,1252.5 404,1246" fill="none" stroke="#FAF4EC" stroke-width="1" />
+        <circle cx="410" cy="1246" r="1.8" fill="#FAF4EC" />
+
+        <g clip-path="url(#artClip2)">
+          <rect x="250" y="1264" width="172" height="168" fill="url(#plate2Sky)" />
+
+          <rect x="296" y="1282" width="108" height="72" rx="2" fill="#F4E5DF" stroke="#532B26" stroke-width="1.2" />
+          <rect x="296" y="1282" width="108" height="14" fill="#5E785A" />
+          <text x="303" y="1292" font-family="ui-monospace, Menlo, monospace" font-size="6.5" font-weight="700" fill="#FAF4EC">SHEETS · LIVE</text>
+          <g stroke="#8A4842" stroke-width="0.7" opacity="0.45">
+            <line x1="296" y1="1310" x2="404" y2="1310" />
+            <line x1="296" y1="1324" x2="404" y2="1324" />
+            <line x1="296" y1="1338" x2="404" y2="1338" />
+            <line x1="336" y1="1296" x2="336" y2="1354" />
+            <line x1="372" y1="1296" x2="372" y2="1354" />
+          </g>
+
+          <rect x="266" y="1316" width="124" height="90" rx="3" fill="#FAF2EA" stroke="#532B26" stroke-width="1.4" />
+          <circle cx="266" cy="1364" r="5" fill="#9A5349" stroke="#532B26" stroke-width="1.2" />
+          <circle cx="390" cy="1364" r="5" fill="#9A5349" stroke="#532B26" stroke-width="1.2" />
+          <line x1="276" y1="1364" x2="380" y2="1364" stroke="#8A4842" stroke-width="0.9" stroke-dasharray="3 2.5" opacity="0.7" />
+
+          <text x="278" y="1334" font-family="Cinzel, Georgia, serif" font-size="8.5" font-weight="700" letter-spacing="1" fill="#8A4842">INNO-WEEK</text>
+          <text x="278" y="1346" font-family="&#39;EB Garamond&#39;, Georgia, serif" font-size="8.5" font-style="italic" fill="#532B26">Registration Confirmed</text>
+
+          <circle cx="371" cy="1338" r="10" fill="#5E785A" />
+          <polyline points="366.5,1338 369.8,1341.2 375.5,1334.8" fill="none" stroke="#FAF4EC" stroke-width="1.8" stroke-linecap="square" />
+
+          <g fill="#532B26">
+            <rect x="278" y="1374" width="6" height="6" />
+            <rect x="287" y="1374" width="3" height="3" />
+            <rect x="293" y="1374" width="6" height="6" />
+            <rect x="278" y="1383" width="3" height="3" />
+            <rect x="284" y="1383" width="6" height="6" />
+            <rect x="293" y="1383" width="3" height="6" />
+            <rect x="278" y="1389" width="6" height="6" />
+            <rect x="293" y="1392" width="6" height="3" />
+          </g>
+          <line x1="312" y1="1379" x2="376" y2="1379" stroke="#8A4842" stroke-width="1.5" />
+          <line x1="312" y1="1387" x2="360" y2="1387" stroke="#8A4842" stroke-width="1" opacity="0.6" />
+          <line x1="312" y1="1394" x2="348" y2="1394" stroke="#8A4842" stroke-width="1" opacity="0.6" />
         </g>
-        <rect x="462" y="1260" width="316" height="96" rx="6" fill="#F6E9E6" fill-opacity="0.62" />
+        <rect x="250" y="1264" width="172" height="168" fill="none" stroke="#8A4842" stroke-width="0.9" />
+
+        <rect x="270" y="1421" width="132" height="22" rx="1" fill="#8A4842" stroke="#FAF5ED" stroke-width="1" />
+        <text class="p-tab" x="336" y="1435.5" text-anchor="middle">Project Initiative</text>
+
+        <text class="p-title" x="256" y="1468">Event Platform</text>
+        <text class="p-title" x="256" y="1487">Inno-Week</text>
+        <text class="p-body" x="256" y="1512">End-to-end registration</text>
+        <text class="p-body" x="256" y="1528">with dynamic forms,</text>
+        <text class="p-body" x="256" y="1544">automated emails &amp; live</text>
+        <text class="p-body" x="256" y="1560">Google Sheets exports.</text>
+
+        <line x1="256" y1="1588" x2="416" y2="1588" stroke="#8A4842" stroke-width="0.6" stroke-opacity="0.35" />
+        <text class="p-tags" x="256" y="1606" fill="#8A4842">NEXT.JS · FULL-STACK</text>
       </g>
-      <rect x="448" y="1194" width="396" height="178" rx="10" fill="none" stroke="#DEC2BC" stroke-width="1.1" />
-      <rect x="468" y="1212" width="166" height="20" rx="10" fill="#B26256" />
-      <text class="c-badge" x="551" y="1225.5" text-anchor="middle">02 · INNO-WEEK PLATFORM</text>
-      <text class="c-title" x="468" y="1254">Event Platform (PI USTHB)</text>
-      <text class="c-tags" x="468" y="1272" fill="#A05246">Next.js  ·  Full-Stack  ·  UI/UX</text>
-      <text class="c-body" x="468" y="1296">Architected the end-to-end event registration</text>
-      <text class="c-body" x="468" y="1314">platform for Project Initiative’s Inno-Week, with</text>
-      <text class="c-body" x="468" y="1332">dynamic forms, automated email notifications, and</text>
-      <text class="c-body" x="468" y="1350">live Google Sheets exports.</text>
 
       
-      <g clip-path="url(#card3Clip)">
-        <rect x="36" y="1388" width="396" height="178" fill="#ECEFE3" />
-        <rect x="36" y="1388" width="396" height="4" fill="#6E733B" />
-        <text class="ghost-num" x="418" y="1466" text-anchor="end" fill="#6E733B" opacity="0.11">03</text>
-        <g opacity="0.26" fill="none" stroke="#6E733B" stroke-width="1">
-          <circle cx="386" cy="1524" r="54" stroke-dasharray="3 4" />
-          <circle cx="386" cy="1524" r="34" />
-          <circle cx="386" cy="1524" r="14" fill="#6E733B" fill-opacity="0.15" />
+      <g>
+        <rect x="448" y="1198" width="188" height="396" rx="2" fill="#FBF5EC" stroke="#535A2D" stroke-width="1" stroke-opacity="0.75" />
+        <rect x="452" y="1202" width="180" height="388" rx="1" fill="none" stroke="#535A2D" stroke-width="0.5" stroke-opacity="0.35" />
+
+        <text class="p-num" x="460" y="1221" fill="#535A2D">III.</text>
+        <circle cx="616" cy="1216" r="10.5" fill="#6E733B" />
+        <circle cx="616" cy="1216" r="6" fill="none" stroke="#FAF4EC" stroke-width="0.9" stroke-dasharray="2 1.5" />
+        <circle cx="616" cy="1216" r="2.2" fill="#FAF4EC" />
+
+        <g clip-path="url(#artClip3)">
+          <rect x="456" y="1234" width="172" height="168" fill="url(#plate3Sky)" />
+
+          <g stroke="#E8DFC5" stroke-width="0.4" opacity="0.14">
+            <line x1="456" y1="1276" x2="628" y2="1276" />
+            <line x1="456" y1="1318" x2="628" y2="1318" />
+            <line x1="456" y1="1360" x2="628" y2="1360" />
+            <line x1="499" y1="1234" x2="499" y2="1402" />
+            <line x1="542" y1="1234" x2="542" y2="1402" />
+            <line x1="585" y1="1234" x2="585" y2="1402" />
+          </g>
+
+          <g transform="translate(470, 1264)">
+            <rect x="6" y="6" width="38" height="48" rx="1.5" fill="#6C7751" stroke="#FAF4EC" stroke-width="1" />
+            <rect x="0" y="0" width="38" height="48" rx="1.5" fill="#FAF4EC" stroke="#2F3B27" stroke-width="1.2" />
+            <line x1="7" y1="12" x2="31" y2="12" stroke="#535A2D" stroke-width="1.6" />
+            <line x1="7" y1="20" x2="26" y2="20" stroke="#535A2D" stroke-width="1.1" opacity="0.65" />
+            <line x1="7" y1="27" x2="31" y2="27" stroke="#535A2D" stroke-width="1.1" opacity="0.65" />
+            <line x1="7" y1="34" x2="22" y2="34" stroke="#C87E43" stroke-width="1.6" />
+          </g>
+
+          <line x1="518" y1="1288" x2="544" y2="1288" stroke="#D9C382" stroke-width="1.3" />
+          <polygon points="544,1284.5 550,1288 544,1291.5" fill="#D9C382" />
+
+          <g transform="translate(556, 1264)">
+            <rect x="0" y="0" width="54" height="54" rx="2" fill="#232D1D" stroke="#D9C382" stroke-width="1.2" />
+            <circle cx="12" cy="12" r="3.4" fill="#FAF4EC" />
+            <circle cx="27" cy="12" r="3.4" fill="#6E733B" />
+            <circle cx="42" cy="12" r="3.4" fill="#D9C382" />
+            <circle cx="12" cy="27" r="3.4" fill="#6E733B" />
+            <circle cx="27" cy="27" r="3.8" fill="#C87E43" />
+            <circle cx="42" cy="27" r="3.4" fill="#FAF4EC" />
+            <circle cx="12" cy="42" r="3.4" fill="#D9C382" />
+            <circle cx="27" cy="42" r="3.4" fill="#FAF4EC" />
+            <circle cx="42" cy="42" r="3.4" fill="#6E733B" />
+          </g>
+
+          <path d="M 583 1320 V 1338 H 542 V 1344" fill="none" stroke="#D9C382" stroke-width="1.3" />
+          <polygon points="538.5,1343 542,1349 545.5,1343" fill="#D9C382" />
+
+          <rect x="478" y="1352" width="128" height="28" rx="2" fill="#FAF4EC" stroke="#2F3B27" stroke-width="1.2" />
+          <polygon points="494,1360 496.5,1364.5 501,1366 496.5,1367.5 494,1372 491.5,1367.5 487,1366 491.5,1364.5" fill="#C87E43" />
+          <line x1="509" y1="1362.5" x2="592" y2="1362.5" stroke="#2F3B27" stroke-width="1.6" />
+          <line x1="509" y1="1369.5" x2="564" y2="1369.5" stroke="#535A2D" stroke-width="1.1" opacity="0.65" />
         </g>
-        <rect x="50" y="1454" width="318" height="84" rx="6" fill="#ECEFE3" fill-opacity="0.62" />
+        <rect x="456" y="1234" width="172" height="168" fill="none" stroke="#535A2D" stroke-width="0.9" />
+
+        <rect x="476" y="1391" width="132" height="22" rx="1" fill="#535A2D" stroke="#FAF5ED" stroke-width="1" />
+        <text class="p-tab" x="542" y="1405.5" text-anchor="middle">AI &amp; ML Workflows</text>
+
+        <text class="p-title" x="462" y="1438">AI, ML &amp;</text>
+        <text class="p-title" x="462" y="1457">Retrieval</text>
+        <text class="p-body" x="462" y="1482">Machine learning &amp; deep</text>
+        <text class="p-body" x="462" y="1498">learning models with</text>
+        <text class="p-body" x="462" y="1514">RAG pipelines &amp; Python</text>
+        <text class="p-body" x="462" y="1530">data workflows.</text>
+
+        <line x1="462" y1="1558" x2="622" y2="1558" stroke="#535A2D" stroke-width="0.6" stroke-opacity="0.35" />
+        <text class="p-tags" x="462" y="1576" fill="#535A2D">ML / DL · LLMS · RAG</text>
       </g>
-      <rect x="36" y="1388" width="396" height="178" rx="10" fill="none" stroke="#C8CDB4" stroke-width="1.1" />
-      <rect x="56" y="1406" width="166" height="20" rx="10" fill="#5D622F" />
-      <text class="c-badge" x="139" y="1419.5" text-anchor="middle">03 · AI &amp; ML WORKFLOWS</text>
-      <text class="c-title" x="56" y="1448">AI, ML &amp; Retrieval Systems</text>
-      <text class="c-tags" x="56" y="1466" fill="#545829">Python  ·  ML / DL  ·  LLMs  ·  RAG</text>
-      <text class="c-body" x="56" y="1490">Building machine learning and deep learning models</text>
-      <text class="c-body" x="56" y="1508">alongside Retrieval-Augmented Generation pipelines</text>
-      <text class="c-body" x="56" y="1526">and Python data workflows over structured datasets.</text>
 
       
-      <g clip-path="url(#card4Clip)">
-        <rect x="448" y="1388" width="396" height="178" fill="url(#plumIndigo)" />
-        <rect x="448" y="1388" width="396" height="4" fill="#7D5468" />
-        <text class="ghost-num" x="830" y="1466" text-anchor="end" fill="#7D5468" opacity="0.11">04</text>
-        <g opacity="0.26" fill="none" stroke="#4E5E7E" stroke-width="1">
-          <path d="M 744 1566 V 1510 Q 744 1480 784 1466 Q 824 1480 824 1510 V 1566" stroke="#7D5468" fill="#7D5468" fill-opacity="0.08" />
-          <rect x="758" y="1490" width="52" height="68" rx="7" fill="#FBF7F0" stroke="#4E5E7E" />
+      <g>
+        <rect x="654" y="1228" width="188" height="396" rx="2" fill="#FBF5EC" stroke="#6B4759" stroke-width="1" stroke-opacity="0.75" />
+        <rect x="658" y="1232" width="180" height="388" rx="1" fill="none" stroke="#6B4759" stroke-width="0.5" stroke-opacity="0.35" />
+
+        <text class="p-num" x="666" y="1251" fill="#6B4759">IV.</text>
+        <circle cx="822" cy="1246" r="10.5" fill="#7D5468" />
+        <path d="M 822 1240 A 5.5 5.5 0 1 0 826.5 1249 A 4.2 4.2 0 1 1 822 1240 Z" fill="#FAF4EC" />
+
+        <g clip-path="url(#artClip4)">
+          <rect x="662" y="1264" width="172" height="168" fill="url(#plate4Sky)" />
+          <path d="M 786 1286 A 12 12 0 1 0 796 1304 A 9.5 9.5 0 1 1 786 1286 Z" fill="#F4E2D8" />
+          <circle cx="696" cy="1296" r="1.6" fill="#F4E2D8" />
+          <circle cx="718" cy="1284" r="1.2" fill="#F4E2D8" opacity="0.8" />
+          <circle cx="752" cy="1294" r="1.4" fill="#F4E2D8" opacity="0.8" />
+          <path d="M 702 1432 V 1352 Q 702 1320 748 1306 Q 794 1320 794 1352 V 1432 Z" fill="#46324B" stroke="#E8D2DC" stroke-width="1" />
+          <rect x="720" y="1338" width="56" height="90" rx="6" fill="#FAF0EA" stroke="#352B3E" stroke-width="1.2" />
+          <rect x="727" y="1348" width="42" height="24" rx="2" fill="#9A7185" fill-opacity="0.35" />
+          <line x1="727" y1="1382" x2="769" y2="1382" stroke="#6B4759" stroke-width="1.6" stroke-linecap="round" />
+          <line x1="727" y1="1392" x2="758" y2="1392" stroke="#6B4759" stroke-width="1" opacity="0.6" stroke-linecap="round" />
+          <circle cx="748" cy="1410" r="6" fill="#7D5468" />
+          <line x1="748" y1="1264" x2="748" y2="1306" stroke="#E8D2DC" stroke-width="0.9" stroke-dasharray="2 2" />
         </g>
-        <rect x="462" y="1454" width="316" height="84" rx="6" fill="#EFE5EC" fill-opacity="0.58" />
+        <rect x="662" y="1264" width="172" height="168" fill="none" stroke="#6B4759" stroke-width="0.9" />
+
+        <rect x="682" y="1421" width="132" height="22" rx="1" fill="#6B4759" stroke="#FAF5ED" stroke-width="1" />
+        <text class="p-tab" x="748" y="1435.5" text-anchor="middle">Sabil App</text>
+
+        <text class="p-title" x="668" y="1468">Charity Meal</text>
+        <text class="p-title" x="668" y="1487">Logistics</text>
+        <text class="p-body" x="668" y="1512">Mobile interface &amp; user</text>
+        <text class="p-body" x="668" y="1528">flow to centralize and</text>
+        <text class="p-body" x="668" y="1544">simplify charity Iftar</text>
+        <text class="p-body" x="668" y="1560">meal distribution.</text>
+
+        <line x1="668" y1="1588" x2="828" y2="1588" stroke="#6B4759" stroke-width="0.6" stroke-opacity="0.35" />
+        <text class="p-tags" x="668" y="1606" fill="#6B4759">FIGMA · UI/UX DESIGN</text>
       </g>
-      <rect x="448" y="1388" width="396" height="178" rx="10" fill="none" stroke="#D1BECB" stroke-width="1.1" />
-      <rect x="468" y="1406" width="124" height="20" rx="10" fill="#7D5468" />
-      <text class="c-badge" x="530" y="1419.5" text-anchor="middle">04 · SABIL APP</text>
-      <text class="c-title" x="468" y="1448">Charity Meal Logistics</text>
-      <text class="c-tags" x="468" y="1466" fill="#634052">Figma  ·  Product Design  ·  UI/UX</text>
-      <text class="c-body" x="468" y="1490">Designed a mobile interface and end-to-end user</text>
-      <text class="c-body" x="468" y="1508">flow to centralize and simplify logistics for</text>
-      <text class="c-body" x="468" y="1526">charity Iftar meal distribution.</text>
     </g>
 
     
-    <g transform="translate(0, 1586)">
+    <g transform="translate(0, 1660)">
       <g transform="translate(440, 94)">
         <circle cx="0" cy="0" r="64" fill="none" stroke="#C5AE90" stroke-width="0.8" stroke-dasharray="2 4" opacity="0.5" />
         <circle cx="0" cy="0" r="42" fill="url(#sunFill)" stroke="#C0633F" stroke-width="1" stroke-opacity="0.45" />
       </g>
-      <path d="M 0 74 Q 160 40 340 68 T 680 56 T 880 72 L 880 144 L 0 144 Z" fill="#3B6E75" fill-opacity="0.2" />
-      <path d="M 0 86 Q 200 54 420 82 T 880 66 L 880 144 L 0 144 Z" fill="#5E785A" fill-opacity="0.25" />
-      <path d="M 0 92 Q 220 116 460 84 T 880 88 L 880 144 L 0 144 Z" fill="#C0633F" fill-opacity="0.32" />
-      <path d="M 0 100 Q 180 74 390 98 T 730 92 T 880 104 L 880 144 L 0 144 Z" fill="#C99238" fill-opacity="0.38" />
-      <path d="M 0 110 Q 220 96 440 108 T 880 102 L 880 144 L 0 144 Z" fill="#F6EFE4" />
+      <path d="M 0 74 Q 160 40 340 68 T 680 56 T 880 72 L 880 184 L 0 184 Z" fill="#3B6E75" fill-opacity="0.2" />
+      <path d="M 0 86 Q 200 54 420 82 T 880 66 L 880 184 L 0 184 Z" fill="#5E785A" fill-opacity="0.25" />
+      <path d="M 0 92 Q 220 116 460 84 T 880 88 L 880 184 L 0 184 Z" fill="#C0633F" fill-opacity="0.32" />
+      <path d="M 0 100 Q 180 74 390 98 T 730 92 T 880 104 L 880 184 L 0 184 Z" fill="#C99238" fill-opacity="0.38" />
+      <path d="M 0 110 Q 220 96 440 108 T 880 102 L 880 184 L 0 184 Z" fill="#F6EFE4" />
       <path d="M 0 110 Q 220 96 440 108 T 880 102" fill="none" stroke="#CDB89B" stroke-width="1" />
 
       <g stroke="#B59B78" stroke-width="1" fill="none" opacity="0.65">
@@ -582,19 +880,24 @@
       </g>
       <polygon points="326,123.5 329,126.5 326,129.5 323,126.5" fill="#C0633F" opacity="0.7" />
       <polygon points="554,123.5 557,126.5 554,129.5 551,126.5" fill="#3B6E75" opacity="0.7" />
-      <text x="440" y="130" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, monospace" font-size="11" letter-spacing="2.2" fill="#5F4D3D">
-        b4m <tspan fill="#C0633F">·</tspan> ALGIERS, ALGERIA
+      <text x="440" y="130" text-anchor="middle" font-family="&#39;IM Fell English&#39;, &#39;EB Garamond&#39;, &#39;Palatino Linotype&#39;, Georgia, serif" font-size="12.5" font-style="italic" letter-spacing="1.8" fill="#5F4D3D">
+        b4m <tspan fill="#C0633F">·</tspan> Algiers, Algeria
+      </text>
+
+      
+      <line x1="168" y1="143" x2="712" y2="143" stroke="#CDB89B" stroke-width="0.7" stroke-opacity="0.7" />
+      <text x="440" y="162" text-anchor="middle" class="contact-text">
+        del.younes2006@gmail.com<tspan fill="#C0633F">   ·   </tspan>linkedin.com/in/delhoum-younes-6766b6284<tspan fill="#3B6E75">   ·   </tspan>github.com/b4m
       </text>
     </g>
   </g>
 
-  
-  <rect x="0.5" y="0.5" width="879" height="1729" rx="14" fill="none" stroke="#CDB89B" stroke-width="1.2" />
-  <rect x="9.5" y="9.5" width="861" height="1711" rx="9" fill="none" stroke="#D9C8B0" stroke-width="0.75" opacity="0.45" />
+  <rect x="0.5" y="0.5" width="879" height="1843" rx="14" fill="none" stroke="#CDB89B" stroke-width="1.2" />
+  <rect x="9.5" y="9.5" width="861" height="1825" rx="9" fill="none" stroke="#D9C8B0" stroke-width="0.75" opacity="0.45" />
   <g stroke="#B59B78" stroke-width="1.3" fill="none" opacity="0.8">
     <path d="M 20 38 L 20 22 L 36 22" />
     <path d="M 844 22 L 860 22 L 860 38" />
-    <path d="M 20 1692 L 20 1708 L 36 1708" />
-    <path d="M 844 1708 L 860 1708 L 860 1692" />
+    <path d="M 20 1806 L 20 1822 L 36 1822" />
+    <path d="M 844 1822 L 860 1822 L 860 1806" />
   </g>
 </svg>
